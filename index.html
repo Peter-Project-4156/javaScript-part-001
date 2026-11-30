@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+Peter
+
+<body>
+    <script>
+        'use strict';
+        //Challenge 1: Calculate Discount
+        const calculateDiscount = (price) => {
+            return price - price * 0.10;
+
+        };
+
+        //Challenge 2: Calculate Tax
+        console.log(calculateDiscount(1000))
+
+        const calculateTax = (price) => {
+            return price * 1.14 - price + price;
+        };
+
+        console.log(calculateTax(500))
+
+        //Challenge 3: Calculate Average
+        const calculateAverage = (price1, price2, price3) => {
+            const sum = price1 + price2 + price3;
+            return sum / 3;
+        };
+
+        console.log(calculateAverage(80, 90, 100))
+
+
+        //Challenge 4: Convert Minutes to Hours
+        const CalculateToHours = (totalMinutes) => {
+            let minutes = totalMinutes % 60;
+            let hours = (totalMinutes - minutes) / 60;
+            return `${hours} hours and ${minutes} minutes`
+        };
+
+        console.log(CalculateToHours(150))
+
+        //Challenge 5: Calculate Employee Salary
+        const calculateSalary = (salary) => {
+            return (salary * 0.15) + salary - (salary * 0.05);
+        }
+
+        console.log(calculateSalary(10000))
+
+        //Challenge 6: Calculate Rectangle
+        const calculatePerimeter = (width, height) => {
+            return (width * 2) + (height * 2);
+        }
+
+        console.log(calculatePerimeter(10, 5))
+
+        //Challenge 7: Format Full Name
+        const formatFullName = (firstName, lastName) => {
+            return `${firstName.trim()} ${lastName.trim()}`.toUpperCase();
+        }
+
+        console.log(formatFullName("  Peter ", " Ayman "))
+
+        //Challenge 8: Convert Temperature
+        const convertTemperature = (temperature) => {
+            return (temperature * 9) / 5 + 32;
+        }
+
+        console.log(convertTemperature(25))
+
+        //Challenge 9: Generate Product Code
+        const generateProductCode = (Name, Id) => {
+            return `${Name.trim().toUpperCase()}-${Id}`.replaceAll(" ", "-");
+        }
+
+        console.log(generateProductCode("  Gaming mouse ", 105))
+    </script>
+</body>
+
+</html>
